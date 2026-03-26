@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background-color: #F4F3F7;
+}
+
+header {
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  font-size: 2.4rem;
+  justify-content: center;
+  padding: 20px 30px;
+  gap: 5px;
+  box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.10), 0px 1px 2px 0px rgba(0, 0, 0, 0.06);
+}
+
+header > img {
+  height: 60px;
+}
+
+main {
+  padding: 50px 100px;
+  margin: 40px 40px;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 50px
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px
+}
+
+form > input {
+  border-radius: 6px;
+  border-width: 1px;
+  border-color: #D6D6D6;
+  border-style: solid;
+  padding: 9px 13px;
+  box-shadow: none;
+  min-width: 100px;
+  max-width: 550px;
+  flex-grow: 1;
+}
+
+form > input:hover {
+  outline: none;
+  box-shadow: 0px 0px 9px 1px rgba(0, 0, 0, .2) inset;
+}
+form > input:focus {
+  outline: none;
+  box-shadow: 0px 0px 7px 0px rgba(0, 0, 0, .2) inset;
+}
+
+form > button {
+  font-family: Inter;
+  padding: 9px 13px;
+  background-color: #070A0D;
+  color: #F4F3F7;
+  border-radius: 6px;
+  border-style: solid;
+  border-color: #070A0D;
+  cursor: pointer;
+}
+
+form > button:hover {
+  background-color: #212428;
+  cursor: pointer;
+}
+
+.ingredients-list {
+  margin: 0 auto;
+}
+
+.action-box {
+  background-color: #DFDAE7;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  /*flex-grow: 1;*/
+  border-radius: 8px;
+  padding: 20px 30px;
+  margin: 0px auto;
+}
+
+.gen-recipe {
+  display: flex;
+  gap: 20px;
+  font-size: 1.1rem;
+  flex-direction: column;
+  justify-content: ;
+  
+}
+
+.gen-recipe > h2,
+.gen-recipe > p {
+  margin: 0;
+}
+
+.action-box > button {
+  height: 2.7rem;
+  width: 125px;
+  border-radius: 10px;
+  border: none;
+  background-color: #A16868;
+  font-weight: 600;
+  padding-left: 10px;
+  padding-right: 10px;
+  cursor: pointer;
+}
+
+.action-box > button:hover {
+  background-color: #A97575;
+}
+
+.action-box > button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.warning {
+  color: crimson;
+}
+
+#recipe-sec {
+  margin-top: 50px;
+}
+
+#recipe-sec > h2 {
+  text-align: center;
+}
