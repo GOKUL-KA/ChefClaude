@@ -16,7 +16,7 @@ export default function IndredientsList(props) {
               <h2>Ready for recipe?</h2>
               <p>Generate a recipe for your ingredients</p>
             </div>
-            <button type="button" disabled = {ingredients.length < 3} onClick = {props.showRecipe}>Get recipe</button>
+            <button type="button" disabled = {ingredients.length < 3} onClick = {props.getRecipe}>Get recipe</button>
           </div>
         </section>
   ) 

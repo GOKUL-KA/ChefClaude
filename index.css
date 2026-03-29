@@ -141,8 +141,20 @@ form > button:hover {
 
 #recipe-sec {
   margin-top: 50px;
+  color: #222123;
 }
 
-#recipe-sec > h2 {
+#recipe-sec > h1 {
   text-align: center;
+}
+
+.loading {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading > img {
+  height: 50px;
 }

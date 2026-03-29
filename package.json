@@ -8,11 +8,18 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@huggingface/inference": "^4.13.15",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
     "react": "19.0.0-rc-8b08e99e-20240713",
     "react-dom": "19.0.0-rc-8b08e99e-20240713",
+    "react-markdown": "^10.1.0",
+    "showdown": "^2.1.0",
     "vite": "latest"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "*"
-  }
+  },
+  "type": "module"
 }
